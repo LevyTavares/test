@@ -56,3 +56,16 @@ def download():
     http://..../[app]/default/download/[filename]
     """
     return response.download(request, db)
+
+
+def novo_filme():
+    form = SQLFORM(Filmes)
+    if form.process().accepted:
+        session.flash = 'Novo filme cadastrado: %S' % form.vars.titulo
+        redirect(URL('index'))
+    elif form.errors:
+        response.flash = 'Erros no formulário'
+    else:
+        if not response.flash:
+            response.flash = 'Por favor, preencha o formulário'
+    return dict(form=form)
