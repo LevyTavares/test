@@ -212,6 +212,7 @@
 'Stylesheet': 'Folha de estilo',
 'submit': 'enviar',
 'Submit': 'Enviar',
+'Success!': 'Success!',
 'Support': 'Suporte',
 'Table': 'Tabela',
 'The "query" is a condition like "db.table1.field1==\'value\'". Something like "db.table1.field1==db.table2.field2" results in a SQL JOIN.': 'Uma "consulta" é uma condição como "db.tabela1.campo1==\'valor\'". Expressões como "db.tabela1.campo1==db.tabela2.campo2" resultam em um JOIN SQL.',

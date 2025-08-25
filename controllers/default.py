@@ -61,8 +61,8 @@ def download():
 def novo_filme():
     form = SQLFORM(Filmes)
     if form.process().accepted:
-        session.flash = 'Novo filme cadastrado: %S' % form.vars.titulo
-        redirect(URL('index'))
+        session.flash = 'Novo filme cadastrado: %s' % form.vars.titulo
+        redirect(URL('novo_filme'))
     elif form.errors:
         response.flash = 'Erros no formulário'
     else:
