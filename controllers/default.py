@@ -69,3 +69,7 @@ def novo_filme():
         if not response.flash:
             response.flash = 'Por favor, preencha o formulário'
     return dict(form=form)
+
+def ver_filmes():
+    grid = SQLFORM.grid(Filmes)
+    return dict(grid=grid)
